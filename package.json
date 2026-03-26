@@ -1,0 +1,24 @@
+{
+  "name": "aws-lambda-copy-s3-objects",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Secure AWS Lambda function to copy S3 objects with AES256 encryption, SNS notifications, and CloudWatch monitoring",
+  "main": "src/index.mjs",
+  "author": "Accenture — Government Cloud Migration",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.540.0",
+    "@aws-sdk/client-sns": "^3.540.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  },
+  "scripts": {
+    "lint": "eslint src/",
+    "package": "zip -r lambda-package.zip src/ node_modules/ package.json"
+  }
+}
