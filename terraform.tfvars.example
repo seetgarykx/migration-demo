@@ -1,0 +1,17 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Example Terraform variable values
+# Copy this file to terraform.tfvars and update with your environment values.
+# ─────────────────────────────────────────────────────────────────────────────
+
+aws_region          = "ap-southeast-1"
+environment         = "prod"
+project_name        = "s3-copy-utility"
+source_bucket_name  = "accenture-gov-source-bucket"
+target_buckets      = "accenture-gov-target-bucket-1 accenture-gov-target-bucket-2@ap-southeast-1"
+vpc_id              = "vpc-0abc123def456789"
+subnet_ids          = ["subnet-0aaa111bbb222ccc", "subnet-0ddd333eee444fff"]
+notification_email  = "ops-team@accenture.com"
+log_retention_days  = 365
+lambda_timeout      = 120
+lambda_memory       = 256
+reserved_concurrency = 100
